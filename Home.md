@@ -2,9 +2,10 @@ Welcome to the ckad-by-examples wiki!
 
 # study notes from CKA 
 
-1. [Secret](Secret.md)
-1. [JsonPath](CKA/json-and-kubectl.md)
-1. [Schedule](CKA/schedule.md)
+1. [Secret](Secret)
+1. [JsonPath](CKA/json-and-kubectl)
+1. [Schedule](CKA/schedule)
+1. [Certificate](CKA/certificate)
 
 # study notes from CKS
 1. Cluster Setup	10%
