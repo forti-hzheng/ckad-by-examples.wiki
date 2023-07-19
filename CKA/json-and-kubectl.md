@@ -295,3 +295,6 @@ Uset kubectl to query a pod and output to json `$ k -n kube-system get pod/etcd-
     }
 }
 ```
+## How to find the json path
+
+Official documents at [k8s jsonpath](https://kubernetes.io/docs/reference/kubectl/jsonpath/) 
