@@ -298,3 +298,32 @@ Uset kubectl to query a pod and output to json `$ k -n kube-system get pod/etcd-
 ## How to find the json path
 
 Official documents at [k8s jsonpath](https://kubernetes.io/docs/reference/kubectl/jsonpath/) 
+
+- Get all pod names:
+
+`kubectl get pod -o=jsonpath='{.items[*].metadata.name}'`
+
+- Get the IP address of a pod:
+
+`kubectl get pod mypod -o=jsonpath='{.status.podIP}'`
+
+- Get the node name where a pod is running:
+
+`kubectl get pod mypod -o=jsonpath='{.spec.nodeName}'`
+
+- Get all container images of all pods:
+
+`kubectl get pod -o=jsonpath='{range .items[*]}{"\n"}{.metadata.name}{":\t"}{range .spec.containers[*]}{.image}{", "}{end}{end}'`
+
+## More jsonpath examples 
+* get label 
+```bash
+controlplane $ k get nodes
+NAME           STATUS   ROLES           AGE   VERSION
+controlplane   Ready    control-plane   21d   v1.27.1
+node01         Ready    <none>          21d   v1.27.1
+```
+Now , want to get Role 
+```bash
+
+```
